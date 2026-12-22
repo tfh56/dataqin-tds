@@ -15,7 +15,7 @@
 <text x="70" y="398" font-size="23" fill="#8a3b3b">&#9679; semantic boundaries lost</text>
 <text x="70" y="432" font-size="23" fill="#8a3b3b">&#9679; constraints implicit</text>
 <text x="70" y="466" font-size="23" fill="#8a3b3b">&#9679; units absent</text>
-<text x="70" y="516" font-size="24" font-weight="bold" fill="#5b6a76">190 tokens</text>
+<text x="70" y="516" font-size="24" font-weight="bold" fill="#5b6a76">175 input tokens</text>
 
 <!-- panel (b) -->
 <rect x="824" y="20" width="752" height="580" rx="12" fill="#f5f7f9" stroke="#d0d8de" stroke-width="1.4"/>
@@ -31,5 +31,6 @@
 <line x1="848" y1="432" x2="1552" y2="432" stroke="#9fc9b8" stroke-width="1"/>
 <text x="870" y="472" font-size="23" fill="#1d6b52">&#9679; typed fields  &#9679; explicit constraint</text>
 <text x="870" y="506" font-size="23" fill="#1d6b52">&#9679; units  &#9679; provenance</text>
-<text x="870" y="556" font-size="24" font-weight="bold" fill="#1d6b52">&#8594; verifiable answer</text>
+<text x="870" y="536" font-size="24" font-weight="bold" fill="#1d6b52">323 input tokens</text>
+<text x="870" y="572" font-size="24" font-weight="bold" fill="#1d6b52">&#8594; verifiable answer</text>
 </svg>
