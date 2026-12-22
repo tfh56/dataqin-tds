@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1280" height="700" fill="#ffffff"/>
+
+  <rect x="0" y="0" width="1280" height="64" fill="#17324d"/>
+  <text x="28" y="43" font-size="30" fill="#ffffff">Semantic capsules at the LLM input layer: one record, three regimes</text>
+
+  <rect x="24" y="84" width="376" height="520" rx="14" fill="#f5f7f9" stroke="#d7dfe5" stroke-width="1.5"/>
+  <text x="44" y="124" font-size="28" font-weight="bold" fill="#17324d">1 | Two packings</text>
+
+  <rect x="44" y="136" width="356" height="180" rx="10" fill="#ffffff" stroke="#c3ccd3" stroke-width="1.4"/>
+  <text x="60" y="172" font-size="24" font-weight="bold" fill="#5b6a76">CSV header + row</text>
+  <text x="60" y="206" font-size="24" fill="#77848f">amount, balance_after,</text>
+  <text x="60" y="236" font-size="24" fill="#77848f">consistency, fraud</text>
+  <text x="60" y="272" font-size="24" fill="#33465a">TRANSFER, 181.00,</text>
+  <text x="60" y="302" font-size="24" fill="#33465a">0.00, 1, 0</text>
+
+  <rect x="44" y="328" width="356" height="256" rx="10" fill="#eaf5f2" stroke="#7fb9a5" stroke-width="1.4"/>
+  <text x="60" y="364" font-size="24" font-weight="bold" fill="#1d6b52">Semantic capsule</text>
+  <text x="60" y="398" font-size="24" fill="#28564a">Capsule = (S, V, K, &#928;)</text>
+  <text x="60" y="428" font-size="24" fill="#2d6a58">S   typed schema</text>
+  <text x="60" y="458" font-size="24" fill="#2d6a58">V   observed values</text>
+  <text x="60" y="488" font-size="24" fill="#2d6a58">K   executable constraints</text>
+  <text x="60" y="518" font-size="24" fill="#2d6a58">&#928;   provenance</text>
+  <line x1="60" y1="538" x2="384" y2="538" stroke="#9fc9b8" stroke-width="1"/>
+  <text x="60" y="568" font-size="22" fill="#1d6b52">Lossless vs. the record</text>
+
+  <rect x="424" y="84" width="376" height="520" rx="14" fill="#f5f7f9" stroke="#d7dfe5" stroke-width="1.5"/>
+  <text x="444" y="124" font-size="28" font-weight="bold" fill="#17324d">2 | Three domains</text>
+  <text x="444" y="152" font-size="22" fill="#7b8794">M1 = field exact match (%)</text>
+
+  <rect x="440" y="164" width="344" height="136" rx="10" fill="#ffffff" stroke="#c3ccd3" stroke-width="1.3"/>
+  <text x="456" y="194" font-size="26" font-weight="bold" fill="#17324d">Transfers</text>
+  <rect x="456" y="204" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="204" width="114" height="16" rx="8" fill="#9aa7b0"/>
+  <text x="614" y="218" font-size="22" fill="#5b6a76">75.8%</text>
+  <rect x="456" y="228" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="228" width="79" height="16" rx="8" fill="#d98b3a"/>
+  <text x="614" y="242" font-size="22" fill="#a9662a">52.5%</text>
+  <text x="456" y="278" font-size="22" fill="#7b8794">fabrication, not accuracy</text>
+
+  <rect x="440" y="316" width="344" height="136" rx="10" fill="#ffffff" stroke="#c3ccd3" stroke-width="1.3"/>
+  <text x="456" y="346" font-size="26" font-weight="bold" fill="#17324d">Orders</text>
+  <rect x="456" y="356" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="356" width="90" height="16" rx="8" fill="#9aa7b0"/>
+  <text x="614" y="370" font-size="22" fill="#5b6a76">60.0%</text>
+  <rect x="456" y="380" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="380" width="127" height="16" rx="8" fill="#2f9e77"/>
+  <text x="614" y="394" font-size="22" fill="#1d6b52">85.0%</text>
+  <text x="456" y="430" font-size="22" fill="#7b8794">sums over typed item lists</text>
+
+  <rect x="440" y="468" width="344" height="136" rx="10" fill="#ffffff" stroke="#c3ccd3" stroke-width="1.3"/>
+  <text x="456" y="498" font-size="26" font-weight="bold" fill="#17324d">Logistics</text>
+  <rect x="456" y="508" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="508" width="80" height="16" rx="8" fill="#9aa7b0"/>
+  <text x="614" y="522" font-size="22" fill="#5b6a76">53.3%</text>
+  <rect x="456" y="532" width="150" height="16" rx="8" fill="#e6eaee"/>
+  <rect x="456" y="532" width="5" height="16" rx="2.5" fill="#c0392b"/>
+  <text x="614" y="546" font-size="22" fill="#a5352a">1.7%</text>
+  <text x="456" y="582" font-size="22" fill="#7b8794">schema echo</text>
+
+  <rect x="824" y="84" width="432" height="520" rx="14" fill="#f5f7f9" stroke="#d7dfe5" stroke-width="1.5"/>
+  <text x="844" y="124" font-size="28" font-weight="bold" fill="#17324d">3 | Outcomes</text>
+
+  <rect x="840" y="140" width="400" height="140" rx="10" fill="#e8f5ef" stroke="#6fbf9b" stroke-width="1.4"/>
+  <text x="858" y="182" font-size="28" font-weight="bold" fill="#176b4d">Orders  +25.0 pp</text>
+  <text x="858" y="216" font-size="22" fill="#2b5e4c">exact match 60.0 -&gt; 85.0</text>
+  <text x="858" y="248" font-size="22" fill="#2b5e4c">fabrication 24.2 -&gt; 15.0%</text>
+
+  <rect x="840" y="290" width="400" height="140" rx="10" fill="#fdf3e3" stroke="#e0b060" stroke-width="1.4"/>
+  <text x="858" y="332" font-size="28" font-weight="bold" fill="#9a6a13">Transfers  -23.3 pp</text>
+  <text x="858" y="366" font-size="22" fill="#7a5a1c">exact match 75.8 -&gt; 52.5</text>
+  <text x="858" y="398" font-size="22" fill="#7a5a1c">fabrication -&gt; 0.0%; coverage falls</text>
+
+  <rect x="840" y="440" width="400" height="140" rx="10" fill="#fdecec" stroke="#e08c8c" stroke-width="1.4"/>
+  <text x="858" y="482" font-size="28" font-weight="bold" fill="#a5352a">Logistics  -51.6 pp</text>
+  <text x="858" y="516" font-size="22" fill="#7d3a34">exact match 53.3 -&gt; 1.7%</text>
+  <text x="858" y="548" font-size="22" fill="#7d3a34">schema echo (negative)</text>
+
+  <rect x="0" y="616" width="1280" height="84" fill="#17324d"/>
+  <text x="28" y="654" font-size="28" font-weight="bold" fill="#ffffff">Pre-inference scorecard: schema completeness, constraint coverage, input density &#963;</text>
+  <text x="28" y="684" font-size="22" fill="#bcd0e2">-&gt; model-independent data-asset disclosure + hash-anchored provenance;  &#961; and exact match stay measured</text>
+</svg>

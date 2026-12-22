@@ -1,0 +1,7 @@
+domain,comparison,label,delta_pp,ci_low_pp,ci_high_pp,n_pairs,wins,losses,ties,sign_p,holm_rank,holm_adj_p,significant_holm
+logistics,TyU-T,typed vs token,23.33333333333333,13.33333333333333,33.33333333333333,6,5,0,1,0.0625,2,0.125,False
+logistics,C-TyU,constraint delta,10.000000000000002,0.0,23.333333333333332,6,2,0,4,0.5,3,0.5,False
+logistics,C-T,capsule vs token,33.33333333333333,19.999999999999996,53.333333333333336,6,6,0,0,0.03125,1,0.09375,False
+overall,TyU-T,typed vs token,23.33333333333333,13.33333333333333,33.33333333333333,6,5,0,1,0.0625,2,0.125,False
+overall,C-TyU,constraint delta,10.000000000000002,0.0,23.333333333333332,6,2,0,4,0.5,3,0.5,False
+overall,C-T,capsule vs token,33.33333333333333,19.999999999999996,53.333333333333336,6,6,0,0,0.03125,1,0.09375,False

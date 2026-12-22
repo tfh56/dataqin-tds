@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="620" fill="#ffffff"/>
+
+<!-- panel (a) -->
+<rect x="24" y="20" width="752" height="580" rx="12" fill="#f5f7f9" stroke="#d0d8de" stroke-width="1.4"/>
+<text x="48" y="62" font-size="30" font-weight="bold" fill="#17324d">(a) Token serialization</text>
+<rect x="48" y="86" width="704" height="250" rx="8" fill="#ffffff" stroke="#c3ccd3" stroke-width="1.2"/>
+<text x="70" y="128" font-size="25" font-weight="bold" fill="#5b6a76">CSV header + row</text>
+<text x="70" y="170" font-size="24" fill="#33465a">type, amount, nameOrig, oldOrg, newOrg,</text>
+<text x="70" y="202" font-size="24" fill="#33465a">nameDest, oldD, newD, isFraud</text>
+<text x="70" y="248" font-size="24" fill="#77848f">TRANSFER, 9839.64, C1231006815,</text>
+<text x="70" y="280" font-size="24" fill="#77848f">170136.0, 160296.36, M1979787155,</text>
+<text x="70" y="312" font-size="24" fill="#77848f">0.0, 0.0, 0</text>
+<line x1="48" y1="352" x2="752" y2="352" stroke="#d0d8de" stroke-width="1"/>
+<text x="70" y="398" font-size="23" fill="#8a3b3b">&#9679; semantic boundaries lost</text>
+<text x="70" y="432" font-size="23" fill="#8a3b3b">&#9679; constraints implicit</text>
+<text x="70" y="466" font-size="23" fill="#8a3b3b">&#9679; units absent</text>
+<text x="70" y="516" font-size="24" font-weight="bold" fill="#5b6a76">190 tokens</text>
+
+<!-- panel (b) -->
+<rect x="824" y="20" width="752" height="580" rx="12" fill="#f5f7f9" stroke="#d0d8de" stroke-width="1.4"/>
+<text x="848" y="62" font-size="30" font-weight="bold" fill="#17324d">(b) Granular semantic capsule</text>
+<rect x="848" y="86" width="704" height="330" rx="8" fill="#eaf5f2" stroke="#7fb9a5" stroke-width="1.2"/>
+<text x="870" y="128" font-size="25" font-weight="bold" fill="#1d6b52">GRANULE TransferEvent#k (schema v1.2)</text>
+<text x="870" y="172" font-size="23" fill="#28564a">type: enum{PAYMENT|TRANSFER|CASH_OUT} = TRANSFER</text>
+<text x="870" y="208" font-size="23" fill="#28564a">amount: decimal(currency=local) = 9839.64</text>
+<text x="870" y="244" font-size="23" fill="#28564a">balance_check: newOrig = oldOrg &#8722; amount</text>
+<text x="870" y="280" font-size="23" fill="#28564a">fraud_flag: boolean = false</text>
+<text x="870" y="316" font-size="23" fill="#28564a">provenance: paysim#row12&#183;ts=step1</text>
+<text x="870" y="366" font-size="23" fill="#1d6b52">170136.0 &#8594; 160296.36  &#10003;</text>
+<line x1="848" y1="432" x2="1552" y2="432" stroke="#9fc9b8" stroke-width="1"/>
+<text x="870" y="472" font-size="23" fill="#1d6b52">&#9679; typed fields  &#9679; explicit constraint</text>
+<text x="870" y="506" font-size="23" fill="#1d6b52">&#9679; units  &#9679; provenance</text>
+<text x="870" y="556" font-size="24" font-weight="bold" fill="#1d6b52">&#8594; verifiable answer</text>
+</svg>
